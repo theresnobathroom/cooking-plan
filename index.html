@@ -430,9 +430,19 @@ function renderMonth() {
   const firstWeek = (m - 1) * WEEKS_PER_MONTH + 1;
   const weeks = Array.from({ length: WEEKS_PER_MONTH }, (_, i) => weekInfo(firstWeek + i));
   const isDetailed = month.status === 'detailed';
+  const unplanned = weeks.filter((w) => !w.detail).map((w) => w.n);
+  const unplannedNote = unplanned.length
+    ? `<p class="muted">Week${unplanned.length > 1 ? 's' : ''} ${unplanned.join(', ')} not planned in detail yet.</p>`
+    : '';
   return `<h1>Month</h1>
     ${pager('month', `Month ${m}`, m <= 1, m >= plan.months.length)}
-    ${isDetailed ? `<h2>${esc(month.theme)}</h2>${weeks.filter((w) => w.detail).map(weekCard).join('')}` : roadmapCard(month)}`;
+    ${isDetailed ? `<h2>${esc(month.theme)}</h2>${weeks.filter((w) => w.detail).map(weekCard).join('')}${unplannedNote}` : roadmapCard(month)}`;
+}
+
+function planStatus(month) {
+  if (month.status !== 'detailed') return 'Not planned in detail yet';
+  const planned = month.weeks.length;
+  return planned < WEEKS_PER_MONTH ? `${planned} of ${WEEKS_PER_MONTH} weeks planned` : 'Planned';
 }
 
 function renderYear() {
@@ -445,7 +455,7 @@ function renderYear() {
       <span class="row"><strong>Month ${month.month}: ${esc(month.theme)}</strong>
         ${isCurrent ? '<span class="badge">Now</span>' : ''}</span>
       <span class="muted">${shortDate(first)} – ${shortDate(last)} · ${
-        month.status === 'detailed' ? 'Planned' : 'Not planned in detail yet'}</span>
+        planStatus(month)}</span>
     </button>`;
   }).join('');
   return `<h1>Year</h1>${rows}`;

@@ -612,9 +612,136 @@
     {
       "month": 2,
       "theme": "Foundation, repeat with confidence",
-      "status": "outline",
+      "status": "detailed",
       "goals": ["Run the Month 1 rotation from memory", "Add eggs and fish skills"],
-      "candidateDishes": ["Shakshuka", "Pan-seared fish with lemon butter", "Sheet-pan salmon"]
+      "candidateDishes": ["Shakshuka", "Pan-seared fish with lemon butter", "Sheet-pan salmon"],
+      "weeks": [
+        {
+          "week": 5,
+          "title": "Week 1 rotation, from memory",
+          "skill": "Cook the Week 1 menu without opening the recipes. Check them only if you get stuck.",
+          "components": [
+            {
+              "role": "Protein A",
+              "make": "Sheet-pan chicken thighs, about 3 lb: the Week 1 rub, or about 1/2 cup Bachan's instead. 425°F, 25–30 min.",
+              "doneWhen": "175–185°F",
+              "ingredients": [
+                "3 lb boneless, skinless chicken thighs (freeze the rest of the pack)",
+                "Week 1 rub: 2 tbsp olive oil, 2 tsp kosher salt, 1 tsp black pepper, 2 tsp smoked paprika, 2 tsp garlic powder",
+                "Or, instead of the rub: about 1/2 cup Bachan's"
+              ],
+              "steps": [
+                "Heat the oven to 425°F and line a sheet pan with foil. With Bachan's, the foil matters: the sugar burns onto a bare pan.",
+                "Pat the thighs dry with paper towels.",
+                "Toss them with the rub or the Bachan's in a large bowl.",
+                "Lay them flat on the pan in one layer with a little space between pieces.",
+                "Roast 25–30 minutes. If using Bachan's, check at 20 minutes and cover any dark edges with foil.",
+                "Check the thickest piece with the thermometer. Pull at 175–185°F.",
+                "Rest 5 minutes, then slice."
+              ]
+            },
+            {
+              "role": "Protein B",
+              "make": "Turkey taco meat: 2 lb of the frozen turkey, thawed in cold water, browned with onion, cumin, chili powder, salt and a splash of water.",
+              "doneWhen": "165°F, no pink",
+              "ingredients": [
+                "1 tbsp avocado oil",
+                "1 large yellow onion, diced",
+                "2 lb frozen 93% lean ground turkey (leave the last 1 lb frozen)",
+                "2 tbsp chili powder",
+                "1 tbsp cumin",
+                "1 1/2 tsp kosher salt",
+                "1/4 cup water"
+              ],
+              "steps": [
+                "Thaw first: keep the turkey sealed in a bag, submerge it in cold tap water, and change the water every 30 minutes. Allow 1–2 hours. Cook it as soon as it is thawed.",
+                "Heat the oil in a large skillet over medium heat. Cook the onion 5 minutes, until soft.",
+                "Turn the heat to medium-high, add the turkey, and break it up with a spoon.",
+                "Cook 8–10 minutes, stirring now and then, until there is no pink left.",
+                "Stir in the chili powder, cumin and salt, and cook 1 minute.",
+                "Add the water and simmer 2–3 minutes, until the pan is mostly dry.",
+                "Check a thick spot with the thermometer. It should read 165°F."
+              ]
+            },
+            {
+              "role": "Starch",
+              "make": "Jasmine rice in the rice cooker.",
+              "doneWhen": "",
+              "ingredients": [
+                "4 cups dry jasmine rice",
+                "About 4 cups water, or to the 4-cup line on your cooker"
+              ],
+              "steps": [
+                "Rinse the rice in the cooker pot or a strainer, swirling and draining, until the water is mostly clear.",
+                "Add the water and start the cooker. If 4 cups is over your cooker's limit, cook two batches.",
+                "When it finishes, leave the lid closed for 10 minutes, then fluff with a fork.",
+                "Spread the rice on a sheet pan to cool before portioning. Get it in the fridge within 2 hours."
+              ]
+            },
+            {
+              "role": "Vegetables",
+              "make": "All 4 lb of broccoli plus the sweet potatoes on hand; oil and salt, 425°F, 20–30 min.",
+              "doneWhen": "Browned and fork-tender",
+              "ingredients": [
+                "4 lb broccoli florets (both bags)",
+                "Sweet potatoes on hand (about 2–3 lb), cut into 3/4-inch cubes",
+                "4 tbsp avocado oil",
+                "2 tsp kosher salt"
+              ],
+              "steps": [
+                "Roast all the broccoli today. Raw broccoli does not freeze well, and 14 meals need plenty of vegetables.",
+                "Toss the sweet potatoes with some of the oil and salt on one pan, and half the broccoli on a second pan.",
+                "Roast the sweet potatoes 10 minutes first, then add the broccoli pan. Roast both 20 minutes more, flipping once.",
+                "When the chicken comes out, roast the second half of the broccoli the same way, about 20 minutes.",
+                "Done when browned at the edges and a fork slides into the sweet potato."
+              ]
+            },
+            {
+              "role": "Sauce 1",
+              "make": "Lemon-garlic yogurt (Greek yogurt, lemon juice, grated garlic, salt, dill).",
+              "doneWhen": "",
+              "ingredients": [
+                "2 cups nonfat Greek yogurt",
+                "3 tbsp lemon juice (about 1 lemon)",
+                "2 garlic cloves, grated",
+                "3/4 tsp kosher salt",
+                "1 tsp dried dill"
+              ],
+              "steps": [
+                "Stir everything together in a bowl.",
+                "Taste. Add salt if it tastes flat, or lemon if it tastes heavy.",
+                "Refrigerate. It keeps 3–4 days."
+              ]
+            },
+            {
+              "role": "Sauce 2",
+              "make": "Bachan's or sesame dressing as a drizzle, plus lime wedges for the turkey bowls. No salsa this week.",
+              "doneWhen": ""
+            }
+          ],
+          "weeknightMeals": [
+            "Chicken rice bowls with broccoli and yogurt sauce or Bachan's",
+            "Turkey bowls with sweet potato, yogurt sauce and a squeeze of lime"
+          ],
+          "store": "Costco",
+          "costcoList": [
+            "Organic broccoli (2 × 2 lb)",
+            "Chicken thighs",
+            "Boneless, skinless chicken breasts",
+            "Pork loin",
+            "Greek yogurt (2)",
+            "Low-sodium soy sauce",
+            "Bachan's",
+            "Sesame dressing"
+          ],
+          "notes": [
+            "Freeze today: the thighs beyond the 3 lb you cook (one bag, for next week); the chicken breasts in two bags of about 3 lb; the pork loin cut into 1-inch chops or two 2–2.5 lb roasts, bagged by cook day. The last 1 lb of turkey stays frozen.",
+            "The pork is loin, not tenderloin. Chops: sear 4–5 minutes per side in a hot skillet. Roasts: take much longer than tenderloin at 425°F, so start checking at 30 minutes. Either way, done at 145°F.",
+            "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
+            "Next Saturday night, move the thigh bag and one pork bag to the fridge to thaw."
+          ]
+        }
+      ]
     },
     {
       "month": 3,
