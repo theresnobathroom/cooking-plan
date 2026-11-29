@@ -24,10 +24,9 @@
   "sundayOrderOfOperations": [
     "Unpack the groceries. Split raw meat into recipe-size portions; freeze what isn't cooking today.",
     "Preheat the oven to 425°F and start the rice cooker.",
-    "Season Protein A and put it in the oven on sheet pan 1.",
-    "Chop vegetables; roast them on sheet pans 2 and 3.",
-    "Cook Protein B on the stovetop while the oven works.",
-    "Make both sauces while everything finishes.",
+    "Season the protein and get it cooking: in the oven, or on the stovetop for ground meat and chili.",
+    "Chop vegetables and roast them on the free racks. Any that don't fit go in when the protein comes out.",
+    "Make the sauce while everything finishes.",
     "Cool 20 minutes, portion into containers, fridge and freezer.",
     "Clean as you go; the session ends when the sink is empty."
   ],
@@ -622,45 +621,22 @@
           "skill": "Cook the Week 1 menu without opening the recipes. Check them only if you get stuck.",
           "components": [
             {
-              "role": "Protein A",
-              "make": "Sheet-pan chicken thighs, about 3 lb: the Week 1 rub, or about 1/2 cup Bachan's instead. 425°F, 25–30 min.",
+              "role": "Protein",
+              "make": "Sheet-pan chicken thighs, the whole pack (about 6–7 lb), on two pans: one with the Week 1 rub, one with Bachan's. 425°F, 25–30 min.",
               "doneWhen": "175–185°F",
               "ingredients": [
-                "3 lb boneless, skinless chicken thighs (freeze the rest of the pack)",
-                "Week 1 rub: 2 tbsp olive oil, 2 tsp kosher salt, 1 tsp black pepper, 2 tsp smoked paprika, 2 tsp garlic powder",
-                "Or, instead of the rub: about 1/2 cup Bachan's"
+                "All the chicken thighs (about 6–7 lb; check the label)",
+                "Pan 1, Week 1 rub: 2 tbsp olive oil, 2 tsp kosher salt, 1 tsp black pepper, 2 tsp smoked paprika, 2 tsp garlic powder",
+                "Pan 2: about 1/2 cup Bachan's"
               ],
               "steps": [
-                "Heat the oven to 425°F and line a sheet pan with foil. With Bachan's, the foil matters: the sugar burns onto a bare pan.",
-                "Pat the thighs dry with paper towels.",
-                "Toss them with the rub or the Bachan's in a large bowl.",
-                "Lay them flat on the pan in one layer with a little space between pieces.",
-                "Roast 25–30 minutes. If using Bachan's, check at 20 minutes and cover any dark edges with foil.",
-                "Check the thickest piece with the thermometer. Pull at 175–185°F.",
+                "Heat the oven to 425°F and line two sheet pans with foil. The Bachan's sugar burns onto a bare pan.",
+                "Pat the thighs dry with paper towels and split them into two bowls.",
+                "Toss one bowl with the rub and the other with the Bachan's.",
+                "Lay each batch flat on its own pan in one layer, with a little space between pieces.",
+                "Roast both pans 25–30 minutes, swapping their positions halfway. Check the Bachan's pan at 20 minutes and cover any dark edges with foil.",
+                "Check the thickest piece on each pan with the thermometer. Pull at 175–185°F.",
                 "Rest 5 minutes, then slice."
-              ]
-            },
-            {
-              "role": "Protein B",
-              "make": "Turkey taco meat: 2 lb of the frozen turkey, thawed in cold water, browned with onion, cumin, chili powder, salt and a splash of water.",
-              "doneWhen": "165°F, no pink",
-              "ingredients": [
-                "1 tbsp avocado oil",
-                "1 large yellow onion, diced",
-                "2 lb frozen 93% lean ground turkey (leave the last 1 lb frozen)",
-                "2 tbsp chili powder",
-                "1 tbsp cumin",
-                "1 1/2 tsp kosher salt",
-                "1/4 cup water"
-              ],
-              "steps": [
-                "Thaw first: keep the turkey sealed in a bag, submerge it in cold tap water, and change the water every 30 minutes. Allow 1–2 hours. Cook it as soon as it is thawed.",
-                "Heat the oil in a large skillet over medium heat. Cook the onion 5 minutes, until soft.",
-                "Turn the heat to medium-high, add the turkey, and break it up with a spoon.",
-                "Cook 8–10 minutes, stirring now and then, until there is no pink left.",
-                "Stir in the chili powder, cumin and salt, and cook 1 minute.",
-                "Add the water and simmer 2–3 minutes, until the pan is mostly dry.",
-                "Check a thick spot with the thermometer. It should read 165°F."
               ]
             },
             {
@@ -690,14 +666,14 @@
               ],
               "steps": [
                 "Roast all the broccoli today. Raw broccoli does not freeze well, and 14 meals need plenty of vegetables.",
-                "Toss the sweet potatoes with some of the oil and salt on one pan, and half the broccoli on a second pan.",
-                "Roast the sweet potatoes 10 minutes first, then add the broccoli pan. Roast both 20 minutes more, flipping once.",
-                "When the chicken comes out, roast the second half of the broccoli the same way, about 20 minutes.",
+                "Toss the sweet potatoes with some of the oil and salt on one pan, and the broccoli on two more pans.",
+                "Roast the sweet potatoes on the free rack while the chicken cooks, about 30 minutes.",
+                "When the chicken comes out, roast both broccoli pans about 20 minutes, flipping once.",
                 "Done when browned at the edges and a fork slides into the sweet potato."
               ]
             },
             {
-              "role": "Sauce 1",
+              "role": "Sauce",
               "make": "Lemon-garlic yogurt (Greek yogurt, lemon juice, grated garlic, salt, dill).",
               "doneWhen": "",
               "ingredients": [
@@ -714,14 +690,15 @@
               ]
             },
             {
-              "role": "Sauce 2",
-              "make": "Bachan's or sesame dressing as a drizzle, plus lime wedges for the turkey bowls. No salsa this week.",
+              "role": "Drizzles",
+              "make": "Bachan's and sesame dressing from the bottle, to change up the bowls through the week.",
               "doneWhen": ""
             }
           ],
           "weeknightMeals": [
-            "Chicken rice bowls with broccoli and yogurt sauce or Bachan's",
-            "Turkey bowls with sweet potato, yogurt sauce and a squeeze of lime"
+            "Chicken rice bowls with broccoli and yogurt sauce",
+            "Chicken with sweet potato and Bachan's",
+            "Chicken over rice with sesame dressing"
           ],
           "store": "Costco",
           "costcoList": [
@@ -735,10 +712,11 @@
             "Sesame dressing"
           ],
           "notes": [
-            "Freeze today: the thighs beyond the 3 lb you cook (one bag, for next week); the chicken breasts in two bags of about 3 lb; the pork loin cut into 1-inch chops or two 2–2.5 lb roasts, bagged by cook day. The last 1 lb of turkey stays frozen.",
-            "The pork is loin, not tenderloin. Chops: sear 4–5 minutes per side in a hot skillet. Roasts: take much longer than tenderloin at 425°F, so start checking at 30 minutes. Either way, done at 145°F.",
+            "One protein this week. The turkey stays frozen for a later week.",
+            "Freeze today: the chicken breasts in one bag, and the pork loin cut in half so it thaws faster. Each is about one week's protein, so label them for future weeks.",
+            "The pork is loin, not tenderloin. It cooks much longer than tenderloin; it is done at 145°F.",
             "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
-            "Next Saturday night, move the thigh bag and one pork bag to the fridge to thaw."
+            "Next week's protein needs thawing: move it to the fridge Friday night. A big piece like the pork loin takes more than one night."
           ]
         }
       ]
