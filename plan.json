@@ -718,6 +718,112 @@
             "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
             "Next week's protein needs thawing: move it to the fridge Friday night. A big piece like the pork loin takes more than one night."
           ]
+        },
+        {
+          "week": 6,
+          "title": "Poaching, straight from the freezer",
+          "skill": "Cook a protein from frozen safely, and keep a mild protein interesting with sauces.",
+          "components": [
+            {
+              "role": "Protein",
+              "make": "Poached chicken breasts, the whole bag (about 6–7 lb), straight from frozen: salted water at a bare simmer until 165°F, then shred.",
+              "doneWhen": "165°F",
+              "ingredients": [
+                "All the frozen chicken breasts (about 6–7 lb; check the label)",
+                "3 tbsp kosher salt",
+                "Cold water to cover by 1 inch"
+              ],
+              "steps": [
+                "If the breasts froze together, run the bag under cold water until the pieces pull apart.",
+                "Lay them in your largest pot in one layer. If they don't fit, cook two batches.",
+                "Cover with cold water by 1 inch and add the salt.",
+                "Heat over medium to a bare simmer, with small bubbles at the edge. Hold it there; boiling makes the chicken tough.",
+                "Frozen breasts take about 50% longer than thawed ones, so start checking at 25 minutes.",
+                "Check the thickest breast. It needs 165°F all the way through.",
+                "Lift the chicken out, rest 5 minutes, and shred with two forks.",
+                "Spoon a little poaching liquid over the shredded chicken so it stays moist."
+              ]
+            },
+            {
+              "role": "Starch",
+              "make": "Jasmine rice in the rice cooker.",
+              "doneWhen": "",
+              "ingredients": [
+                "4 cups dry jasmine rice",
+                "About 4 cups water, or to the 4-cup line on your cooker"
+              ],
+              "steps": [
+                "Rinse the rice in the cooker pot or a strainer, swirling and draining, until the water is mostly clear.",
+                "Add the water and start the cooker. If 4 cups is over your cooker's limit, cook two batches.",
+                "When it finishes, leave the lid closed for 10 minutes, then fluff with a fork.",
+                "Spread the rice on a sheet pan to cool before portioning. Get it in the fridge within 2 hours."
+              ]
+            },
+            {
+              "role": "Vegetables",
+              "make": "Roasted broccoli at 425°F, 20 min; raw cabbage slaw (cabbage, lime, salt, a little Greek yogurt).",
+              "doneWhen": "",
+              "ingredients": [
+                "3 lb broccoli florets",
+                "3 tbsp avocado oil",
+                "2 1/2 tsp kosher salt, divided",
+                "1 small green cabbage, thinly sliced",
+                "1/4 cup lime juice (about 2 limes)",
+                "1/3 cup nonfat Greek yogurt"
+              ],
+              "steps": [
+                "Heat the oven to 425°F.",
+                "Toss the broccoli with the oil and 1 1/2 tsp salt, and spread it on two sheet pans.",
+                "Roast 20 minutes, flipping once, until browned at the edges.",
+                "For the slaw, toss the cabbage with the lime juice and remaining salt. Squeeze it with your hands for a minute until it softens.",
+                "Stir in the yogurt and taste for salt and lime."
+              ]
+            },
+            {
+              "role": "Sauce",
+              "make": "Chimichurri (parsley, garlic, red wine vinegar, olive oil, chili flakes, salt).",
+              "doneWhen": "",
+              "ingredients": [
+                "1 large bunch parsley, finely chopped (about 1 1/2 cups)",
+                "4 garlic cloves, minced",
+                "1/4 cup red wine vinegar",
+                "1/2 cup olive oil",
+                "1/2 tsp chili flakes",
+                "1 tsp kosher salt"
+              ],
+              "steps": [
+                "Stir the garlic, vinegar, chili flakes and salt together. Let it sit 5 minutes to soften the garlic.",
+                "Stir in the parsley and oil.",
+                "Taste and adjust the salt and vinegar.",
+                "Refrigerate. It keeps 3–4 days."
+              ]
+            },
+            {
+              "role": "Drizzles",
+              "make": "The rest of the Bachan's and sesame dressing, to change up the bowls through the week.",
+              "doneWhen": ""
+            }
+          ],
+          "weeknightMeals": [
+            "Shredded chicken rice bowls with broccoli and chimichurri",
+            "Chicken tacos with slaw on corn tortillas",
+            "Chicken over rice with Bachan's or sesame dressing"
+          ],
+          "store": "Foodland Kihei",
+          "costcoList": [
+            "Broccoli (about 3 lb)",
+            "Green cabbage (1 small)",
+            "Parsley (1 large bunch)",
+            "Limes, if you're out",
+            "Corn tortillas, if you're out",
+            "Greek yogurt, if you're low"
+          ],
+          "notes": [
+            "Nothing was thawed this week, so the chicken poaches from frozen. That is safe; it just takes longer.",
+            "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
+            "Next week is the pork loin. Move both halves to the fridge Thursday night; pieces that size need more than a day to thaw.",
+            "Still in the freezer after this week: the pork loin (two halves) and 3.25 lb of ground turkey, enough for a turkey chili week with beans."
+          ]
         }
       ]
     },
