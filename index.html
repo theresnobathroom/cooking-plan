@@ -468,6 +468,7 @@ function renderReference() {
     <section class="card"><h2>Sunday order of operations</h2>${list(plan.sundayOrderOfOperations, 'ol')}</section>
     <section class="card"><h2>The 7-day rule</h2><p>${esc(plan.sevenDayRule)}</p></section>
     ${plan.shoppingRule ? `<section class="card"><h2>Where to shop</h2><p>${esc(plan.shoppingRule)}</p></section>` : ''}
+    ${plan.airFryer ? `<section class="card"><h2>Air fryer</h2>${list(plan.airFryer)}</section>` : ''}
     <section class="card"><h2>Pantry</h2>${list(plan.pantry)}</section>
     <section class="card"><h2>Food safety</h2>${list(plan.foodSafety)}</section>
     <section class="card"><h2>Calendar</h2>

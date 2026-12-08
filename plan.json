@@ -5,6 +5,16 @@
   "breakfast": "Greek yogurt + frozen berries + oats, or 3 eggs + egg whites",
   "shoppingRule": "Small trips (under about $100) go to Foodland Kihei. Big trips (about $100 or more, like pantry restocks) go to Costco, which is 30 minutes out of the way.",
   "sevenDayRule": "Portion 14 meals Sunday. Fridge the Mon–Wed meals, freeze the Thu–Sun meals, and move each frozen meal to the fridge the night before.",
+  "airFryer": [
+    "Basket holds about 2 lb at a time, so the oven stays the main batch cooker. On cook day, use the air fryer as an extra rack.",
+    "Sweet potato cubes (3/4 inch): 400°F, 15–20 min, shake halfway.",
+    "Broccoli florets: 375°F, 8–10 min, shake halfway.",
+    "Chicken thighs (one batch): 380°F, 20–25 min, until 175–185°F.",
+    "Reheat roasted vegetables, sweet potatoes, thighs and pork: 350°F, 5–8 min. They crisp back up instead of going soggy.",
+    "Reheat chicken breast: 350°F, about 5 min, with a splash of water or sauce first.",
+    "Freezer meals (Thu–Sun): thaw in the fridge overnight first, then air-fry. Rice reheats better in the microwave with a damp paper towel.",
+    "Lightly oil the food, not the basket, and don't crowd it: one layer cooks evenly."
+  ],
   "pantry": [
     "Jasmine rice (25 lb) and rolled oats",
     "Extra-virgin olive oil, avocado oil",
@@ -25,7 +35,7 @@
     "Unpack the groceries. Split raw meat into recipe-size portions; freeze what isn't cooking today.",
     "Preheat the oven to 425°F and start the rice cooker.",
     "Season the protein and get it cooking: in the oven, or on the stovetop for ground meat and chili.",
-    "Chop vegetables and roast them on the free racks. Any that don't fit go in when the protein comes out.",
+    "Chop vegetables and roast them on the free racks, with one batch in the air fryer (sweet potatoes or broccoli). Any that don't fit go in when the protein comes out.",
     "Make the sauce while everything finishes.",
     "Cool 20 minutes, portion into containers, fridge and freezer.",
     "Clean as you go; the session ends when the sink is empty."
@@ -820,7 +830,9 @@
           ],
           "notes": [
             "Nothing was thawed this week, so the chicken poaches from frozen. That is safe; it just takes longer.",
+            "Cook day moved to Monday, Dec 7 this week. Same recipe; nothing else changes.",
             "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
+            "Reheat the chicken in the air fryer at 350°F for about 5 minutes with a spoonful of poaching liquid or sauce so it stays moist. Broccoli: 350°F, 5–8 minutes. Rice stays in the microwave.",
             "Next week is the pork loin. Move both halves to the fridge Thursday night; pieces that size need more than a day to thaw.",
             "Still in the freezer after this week: the pork loin (two halves), two packs of chicken thighs plus two packs of breasts (a mixed-chicken week), and 3.25 lb of ground turkey, enough for a turkey chili week with beans."
           ]
