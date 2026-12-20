@@ -469,6 +469,11 @@ function renderReference() {
     <section class="card"><h2>The 7-day rule</h2><p>${esc(plan.sevenDayRule)}</p></section>
     ${plan.shoppingRule ? `<section class="card"><h2>Where to shop</h2><p>${esc(plan.shoppingRule)}</p></section>` : ''}
     ${plan.airFryer ? `<section class="card"><h2>Air fryer</h2>${list(plan.airFryer)}</section>` : ''}
+    ${plan.fridgeCheckUrl ? `<section class="card"><h2>Fridge check</h2>
+      <p>Saturday morning, before the shop: take photos of the fridge, freezer and pantry, and Claude says whether next week's list is already covered.</p>
+      <div class="actions"><a class="btn primary" href="${esc(plan.fridgeCheckUrl)}">Open the fridge check</a></div></section>` : ''}
+    ${plan.cleaning ? `<section class="card"><h2>Cleaning, 5 minutes a day</h2><p>${esc(plan.cleaning.note)}</p>
+      ${list(plan.cleaning.days.map((d) => d.day + ': ' + d.task))}</section>` : ''}
     <section class="card"><h2>Pantry</h2>${list(plan.pantry)}</section>
     <section class="card"><h2>Food safety</h2>${list(plan.foodSafety)}</section>
     <section class="card"><h2>Calendar</h2>

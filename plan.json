@@ -836,6 +836,202 @@
             "Next week is the pork loin. Move both halves to the fridge Thursday night; pieces that size need more than a day to thaw.",
             "Still in the freezer after this week: the pork loin (two halves), two packs of chicken thighs plus two packs of breasts (a mixed-chicken week), and 3.25 lb of ground turkey, enough for a turkey chili week with beans."
           ]
+        },
+        {
+          "week": 7,
+          "title": "Roasting a big cut",
+          "skill": "Roast a large pork loin to temperature, rest it, and slice it thin so it stays juicy all week.",
+          "components": [
+            {
+              "role": "Protein",
+              "make": "Both pork loin halves with a brown sugar and paprika rub, 400°F until 145°F (about 20 minutes per pound), rest 10 minutes, slice thin.",
+              "doneWhen": "145°F",
+              "ingredients": [
+                "The pork loin, both halves (thawed in the fridge from Thursday night)",
+                "Rub: 2 tbsp brown sugar, 1 tbsp kosher salt, 2 tsp smoked paprika, 2 tsp garlic powder, 1 tsp black pepper",
+                "2 tbsp olive oil"
+              ],
+              "steps": [
+                "Heat the oven to 400°F. Pat the pork dry and rub it with the oil, then the rub.",
+                "Set both halves fat side up on a foil-lined sheet pan, with space between them.",
+                "Roast about 20 minutes per pound of each half. Start checking the thickest part at 40 minutes.",
+                "Pull at 145°F, rest 10 minutes under loose foil, then slice thin across the grain.",
+                "Spoon the pan juices over the slices before portioning so they stay moist."
+              ]
+            },
+            {
+              "role": "Starch",
+              "make": "Jasmine rice in the rice cooker.",
+              "doneWhen": "",
+              "ingredients": [
+                "4 cups dry jasmine rice",
+                "About 4 cups water, or to the 4-cup line on your cooker"
+              ],
+              "steps": [
+                "Rinse the rice in the cooker pot or a strainer, swirling and draining, until the water is mostly clear.",
+                "Add the water and start the cooker. If 4 cups is over your cooker's limit, cook two batches.",
+                "When it finishes, leave the lid closed for 10 minutes, then fluff with a fork.",
+                "Spread the rice on a sheet pan to cool before portioning. Get it in the fridge within 2 hours."
+              ]
+            },
+            {
+              "role": "Vegetables",
+              "make": "Roasted broccoli on the free rack, plus sweet potato cubes in the air fryer.",
+              "doneWhen": "Browned and fork-tender",
+              "ingredients": [
+                "3 lb broccoli florets",
+                "About 2 lb sweet potatoes, in 3/4-inch cubes",
+                "3 tbsp avocado oil",
+                "2 tsp kosher salt"
+              ],
+              "steps": [
+                "Toss the broccoli with most of the oil and salt and roast at 400°F beside the pork, about 20–25 minutes, flipping once.",
+                "Toss the sweet potatoes with the rest and air fry at 400°F, 15–20 minutes, shaking halfway."
+              ]
+            },
+            {
+              "role": "Sauce",
+              "make": "Chimichurri (repeat from Week 6).",
+              "doneWhen": "",
+              "ingredients": [
+                "1 large bunch parsley, finely chopped",
+                "4 garlic cloves, minced",
+                "1/4 cup red wine vinegar",
+                "1/2 cup olive oil",
+                "1/2 tsp chili flakes",
+                "1 tsp kosher salt"
+              ],
+              "steps": [
+                "Stir the garlic, vinegar, chili flakes and salt together and let it sit 5 minutes.",
+                "Stir in the parsley and oil, taste, and refrigerate. It keeps 3–4 days."
+              ]
+            }
+          ],
+          "weeknightMeals": [
+            "Sliced pork over rice with broccoli and chimichurri",
+            "Pork with sweet potatoes",
+            "Pork fried rice in a hot skillet with an egg"
+          ],
+          "store": "Foodland Kihei",
+          "costcoList": [
+            "Broccoli (about 3 lb)",
+            "Sweet potatoes (about 2 lb)",
+            "Parsley (1 large bunch)",
+            "Garlic, if low"
+          ],
+          "notes": [
+            "Added on Dec 19 after the week, so the plan has no gap. If the pork loin is still in the freezer, cook it as Week 8 and move the mixed chicken to Week 9.",
+            "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun)."
+          ]
+        },
+        {
+          "week": 8,
+          "title": "Two cuts, one pan schedule",
+          "skill": "Roast thighs and breasts together and pull each at its own temperature.",
+          "components": [
+            {
+              "role": "Protein",
+              "make": "The two packs of chicken thighs and two packs of breasts on separate pans with the Week 1 rub, 425°F. Breasts out at 165°F (20–25 min), thighs at 175–185°F (25–30 min).",
+              "doneWhen": "Breasts 165°F, thighs 175–185°F",
+              "ingredients": [
+                "Two packs of chicken thighs and two packs of chicken breasts from the freezer (about 6 lb in all)",
+                "Week 1 rub, doubled: 4 tbsp olive oil, 4 tsp kosher salt, 2 tsp black pepper, 4 tsp smoked paprika, 4 tsp garlic powder"
+              ],
+              "steps": [
+                "Heat the oven to 425°F and line two sheet pans with foil.",
+                "Pat all the chicken dry. Put the breasts on one pan and the thighs on the other, and toss each with half the rub.",
+                "Roast both. Check the breasts at 20 minutes and pull them at 165°F in the thickest part.",
+                "Leave the thighs in until 175–185°F, about 25–30 minutes.",
+                "If any pieces were still icy, add about half again to the time and check each piece with the thermometer.",
+                "Rest 5 minutes, then slice."
+              ]
+            },
+            {
+              "role": "Starch",
+              "make": "Jasmine rice in the rice cooker.",
+              "doneWhen": "",
+              "ingredients": [
+                "4 cups dry jasmine rice",
+                "About 4 cups water, or to the 4-cup line on your cooker"
+              ],
+              "steps": [
+                "Rinse the rice in the cooker pot or a strainer, swirling and draining, until the water is mostly clear.",
+                "Add the water and start the cooker. If 4 cups is over your cooker's limit, cook two batches.",
+                "When it finishes, leave the lid closed for 10 minutes, then fluff with a fork.",
+                "Spread the rice on a sheet pan to cool before portioning. Get it in the fridge within 2 hours."
+              ]
+            },
+            {
+              "role": "Vegetables",
+              "make": "Roasted green beans and carrots on the free rack after the chicken comes out.",
+              "doneWhen": "Browned at the edges",
+              "ingredients": [
+                "2 lb green beans, trimmed",
+                "2 lb carrots, cut into sticks",
+                "3 tbsp avocado oil",
+                "2 tsp kosher salt"
+              ],
+              "steps": [
+                "Toss each vegetable with oil and salt on its own sheet pan.",
+                "Roast at 425°F: green beans about 15 minutes, carrots 20–25 minutes, stirring once."
+              ]
+            },
+            {
+              "role": "Sauce 1",
+              "make": "Soy-ginger glaze (shoyu, rice vinegar, honey, grated ginger and garlic), simmered until syrupy.",
+              "doneWhen": "Syrupy",
+              "ingredients": [
+                "1/2 cup shoyu",
+                "1/4 cup rice vinegar",
+                "1/4 cup honey",
+                "1 tbsp grated fresh ginger",
+                "3 garlic cloves, grated"
+              ],
+              "steps": [
+                "Whisk everything in a small pot.",
+                "Simmer 3–5 minutes over medium until it coats a spoon. It thickens more as it cools.",
+                "Keep it in a jar and spoon it over the chicken when you eat."
+              ]
+            },
+            {
+              "role": "Sauce 2",
+              "make": "Lemon-garlic yogurt (repeat).",
+              "doneWhen": "",
+              "ingredients": [
+                "2 cups nonfat Greek yogurt",
+                "3 tbsp lemon juice (about 1 lemon)",
+                "2 garlic cloves, grated",
+                "3/4 tsp kosher salt",
+                "1 tsp dried dill"
+              ],
+              "steps": [
+                "Stir everything together, taste for salt and lemon, and refrigerate. It keeps 3–4 days."
+              ]
+            }
+          ],
+          "weeknightMeals": [
+            "Chicken rice bowls with soy-ginger glaze and green beans",
+            "Sliced breast with carrots and yogurt sauce",
+            "Chicken over rice with the last of the glaze"
+          ],
+          "saturdayNight": [
+            "Move the two packs of thighs and two packs of breasts to the fridge tonight. If they are still icy tomorrow, roast them anyway and add time.",
+            "Do the fridge check before you shop: it may already cover part of this list."
+          ],
+          "store": "Foodland Kihei",
+          "costcoList": [
+            "Green beans (2 lb)",
+            "Carrots (2 lb)",
+            "Fresh ginger and garlic",
+            "Lemons (1–2)",
+            "Greek yogurt (2 cups), plus breakfast yogurt if low",
+            "Eggs and berries for breakfast, if low"
+          ],
+          "notes": [
+            "One protein family this week: the chicken held back from Week 6.",
+            "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
+            "Still in the freezer after this week: 3.25 lb of ground turkey, enough for a turkey chili week with beans."
+          ]
         }
       ]
     },
@@ -857,57 +1053,107 @@
       "month": 5,
       "theme": "Mexican",
       "status": "outline",
-      "goals": ["Braises, salsas, tortillas"],
+      "goals": [
+        "Braises, salsas, tortillas"
+      ],
       "candidateDishes": ["Chicken tinga", "Carne asada", "Black bean soup"]
     },
     {
       "month": 6,
       "theme": "Japanese and local Hawaii",
       "status": "outline",
-      "goals": ["Fish handling, rice, marinades"],
+      "goals": [
+        "Fish handling, rice, marinades"
+      ],
       "candidateDishes": ["Poke", "Teriyaki salmon", "Shoyu chicken", "Katsu (baked)"]
     },
     {
       "month": 7,
       "theme": "Mediterranean",
       "status": "outline",
-      "goals": ["Grilling, yogurt marinades, grain salads"],
+      "goals": [
+        "Grilling, yogurt marinades, grain salads"
+      ],
       "candidateDishes": ["Chicken souvlaki", "Kofta", "Tabbouleh"]
     },
     {
       "month": 8,
       "theme": "Lean cut month (aligns with fitness cut)",
       "status": "outline",
-      "goals": ["Highest-volume, lowest-calorie versions of the rotation"],
+      "goals": [
+        "Highest-volume, lowest-calorie versions of the rotation"
+      ],
       "candidateDishes": ["Big salads", "Soups", "Fish and vegetable trays"]
     },
     {
       "month": 9,
       "theme": "Showpiece 1: steak",
       "status": "outline",
-      "goals": ["Sear, rest, pan sauce, plating"],
+      "goals": [
+        "Sear, rest, pan sauce, plating"
+      ],
       "candidateDishes": ["Seared steak with pan sauce", "Roasted vegetables"]
     },
     {
       "month": 10,
       "theme": "Showpiece 2: roast chicken",
       "status": "outline",
-      "goals": ["Whole bird, carving, jus"],
+      "goals": [
+        "Whole bird, carving, jus"
+      ],
       "candidateDishes": ["Roast chicken", "Potatoes", "Green salad"]
     },
     {
       "month": 11,
       "theme": "Showpiece 3: risotto and one dessert",
       "status": "outline",
-      "goals": ["Technique dishes that need attention"],
+      "goals": [
+        "Technique dishes that need attention"
+      ],
       "candidateDishes": ["Mushroom risotto", "Simple dessert"]
     },
     {
       "month": 12,
       "theme": "Date-night rehearsal",
       "status": "outline",
-      "goals": ["Plan and run a full 3-course dinner twice"],
+      "goals": [
+        "Plan and run a full 3-course dinner twice"
+      ],
       "candidateDishes": ["His best three dishes", "Timed menu"]
     }
-  ]
+  ],
+  "fridgeCheckUrl": "https://claude.ai/artifact/Kt6AJy5EdsM2HPosxTFA75",
+  "cleaning": {
+    "note": "About 5 minutes a day, 35 a week, in the evening with the cooking step. Saturday falls just before the shop, when the fridge is emptiest.",
+    "days": [
+      {
+        "day": "Sunday",
+        "task": "After cook day: wipe the stove, counters and the air fryer basket."
+      },
+      {
+        "day": "Monday",
+        "task": "Bathroom: sink, mirror and a quick toilet wipe."
+      },
+      {
+        "day": "Tuesday",
+        "task": "Vacuum the main room."
+      },
+      {
+        "day": "Wednesday",
+        "task": "Kitchen sink and microwave; move the Thu–Fri meals to the fridge."
+      },
+      {
+        "day": "Thursday",
+        "task": "Shower or tub: a quick scrub."
+      },
+      {
+        "day": "Friday",
+        "task": "Trash and recycling out, then sweep the kitchen floor."
+      },
+      {
+        "day": "Saturday",
+        "task": "Fridge clear-out: toss anything old, wipe the shelves, then do the fridge check."
+      }
+    ]
+  }
 }
