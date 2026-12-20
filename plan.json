@@ -839,6 +839,18 @@
         },
         {
           "week": 7,
+          "title": "No cook day",
+          "skill": "The pork loin stayed in the freezer this week; it moved to Week 8.",
+          "components": [],
+          "weeknightMeals": [],
+          "store": "Foodland Kihei",
+          "costcoList": [],
+          "notes": [
+            "Nothing was cooked on Dec 13. The pork loin is cooked on Sunday, Dec 20 (Week 8) instead."
+          ]
+        },
+        {
+          "week": 8,
           "title": "Roasting a big cut",
           "skill": "Roast a large pork loin to temperature, rest it, and slice it thin so it stays juicy all week.",
           "components": [
@@ -847,11 +859,12 @@
               "make": "Both pork loin halves with a brown sugar and paprika rub, 400°F until 145°F (about 20 minutes per pound), rest 10 minutes, slice thin.",
               "doneWhen": "145°F",
               "ingredients": [
-                "The pork loin, both halves (thawed in the fridge from Thursday night)",
+                "The pork loin, both halves (from the freezer)",
                 "Rub: 2 tbsp brown sugar, 1 tbsp kosher salt, 2 tsp smoked paprika, 2 tsp garlic powder, 1 tsp black pepper",
                 "2 tbsp olive oil"
               ],
               "steps": [
+                "If the halves are still frozen in the morning, thaw them in cold water: sealed bag, fully under water, change the water every 30 minutes, about 30 minutes per pound. Or roast from frozen and add about half again to the time.",
                 "Heat the oven to 400°F. Pat the pork dry and rub it with the oil, then the rub.",
                 "Set both halves fat side up on a foil-lined sheet pan, with space between them.",
                 "Roast about 20 minutes per pound of each half. Start checking the thickest part at 40 minutes.",
@@ -920,12 +933,27 @@
             "Garlic, if low"
           ],
           "notes": [
-            "Added on Dec 19 after the week, so the plan has no gap. If the pork loin is still in the freezer, cook it as Week 8 and move the mixed chicken to Week 9.",
-            "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun)."
+            "Moved from Week 7, when the pork stayed in the freezer.",
+            "Cooking from frozen is safe; it just takes about 50% longer. Go by the thermometer: 145°F in the thickest part.",
+            "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
+            "Still in the freezer after this week: two packs of chicken thighs and two packs of breasts (Week 9, Dec 27), and 3.25 lb of ground turkey (Week 10, Jan 3)."
+          ],
+          "saturdayNight": [
+            "Move both pork loin halves from the freezer to the fridge tonight. They will not fully thaw by morning, so finish them in cold water or roast from frozen.",
+            "Do the fridge check before you shop: it may already cover part of this list."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "theme": "Sauces and knife speed",
+      "status": "detailed",
+      "goals": ["Five sauces by heart", "Dice an onion in under a minute"],
+      "candidateDishes": ["Chimichurri", "Tzatziki", "Peanut sauce", "Salsa verde", "Pan gravy"],
+      "weeks": [
         {
-          "week": 8,
+          "week": 9,
           "title": "Two cuts, one pan schedule",
           "skill": "Roast thighs and breasts together and pull each at its own temperature.",
           "components": [
@@ -1028,19 +1056,114 @@
             "Eggs and berries for breakfast, if low"
           ],
           "notes": [
-            "One protein family this week: the chicken held back from Week 6.",
+            "Moved from Week 8 when the pork loin took that slot. One protein family this week: the chicken held back from Week 6.",
             "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
-            "Still in the freezer after this week: 3.25 lb of ground turkey, enough for a turkey chili week with beans."
+            "Still in the freezer after this week: 3.25 lb of ground turkey, cooked as Week 10 turkey chili. Move it to the fridge Friday night, Jan 1."
+          ],
+          "midweek": {
+            "day": "Friday",
+            "title": "Thaw the turkey",
+            "task": "Move the 3.25 lb of ground turkey from the freezer to the fridge tonight for Sunday's chili (Week 10)."
+          }
+        },
+        {
+          "week": 10,
+          "title": "Turkey chili, stretched with beans",
+          "skill": "Build a big pot of chili: brown the meat in batches, bloom the spices, then simmer until thick. Beans stretch 3 lb of turkey to 14 meals.",
+          "components": [
+            {
+              "role": "Protein",
+              "make": "Turkey and bean chili: all 3.25 lb ground turkey browned in two batches, onion, peppers, garlic, spices, crushed tomatoes and three cans of beans, simmered 30–40 minutes.",
+              "doneWhen": "Turkey 165°F; chili thick enough to mound on a spoon",
+              "ingredients": [
+                "All the ground turkey (about 3.25 lb), thawed in the fridge from Friday night",
+                "2 onions, diced",
+                "2 bell peppers, diced",
+                "6 garlic cloves, minced",
+                "3 tbsp chili powder, 1 tbsp cumin, 2 tsp smoked paprika, 2 tsp kosher salt",
+                "2 tbsp tomato paste",
+                "2 cans (28 oz) crushed tomatoes",
+                "3 cans (15 oz) beans (kidney, black or pinto), drained and rinsed",
+                "2 tbsp avocado oil"
+              ],
+              "steps": [
+                "Heat 1 tbsp oil in your largest pot over medium-high. Brown half the turkey, breaking it up, about 6 minutes, then move it to a bowl. Repeat with the rest; crowding the pot steams it.",
+                "Lower to medium, add the remaining oil, the onions and peppers, and cook 6–8 minutes until soft.",
+                "Stir in the garlic, spices and tomato paste for 1 minute, until fragrant and darker.",
+                "Return the turkey, add the tomatoes and beans, and bring to a simmer.",
+                "Simmer uncovered 30–40 minutes, stirring now and then, until thick. Taste for salt and chili powder.",
+                "Cool 20 minutes before portioning. Chili freezes well, so the Thu–Sun meals hold up fine."
+              ]
+            },
+            {
+              "role": "Starch",
+              "make": "Jasmine rice in the rice cooker.",
+              "doneWhen": "",
+              "ingredients": [
+                "4 cups dry jasmine rice",
+                "About 4 cups water, or to the 4-cup line on your cooker"
+              ],
+              "steps": [
+                "Rinse the rice in the cooker pot or a strainer, swirling and draining, until the water is mostly clear.",
+                "Add the water and start the cooker. If 4 cups is over your cooker's limit, cook two batches.",
+                "When it finishes, leave the lid closed for 10 minutes, then fluff with a fork.",
+                "Spread the rice on a sheet pan to cool before portioning. Get it in the fridge within 2 hours."
+              ]
+            },
+            {
+              "role": "Vegetables",
+              "make": "Roasted broccoli at 425°F, 20 minutes, on the side of each bowl.",
+              "doneWhen": "Browned at the edges",
+              "ingredients": [
+                "3 lb broccoli florets",
+                "3 tbsp avocado oil",
+                "1 1/2 tsp kosher salt"
+              ],
+              "steps": [
+                "Toss the broccoli with the oil and salt on two sheet pans and roast 20 minutes, flipping once."
+              ]
+            },
+            {
+              "role": "Topping",
+              "make": "Greek yogurt with lime and salt, in place of sour cream.",
+              "doneWhen": "",
+              "ingredients": [
+                "2 cups nonfat Greek yogurt",
+                "Juice of 1 lime",
+                "1/2 tsp kosher salt"
+              ],
+              "steps": [
+                "Stir together and keep it in a jar. Spoon it over the chili when you eat."
+              ]
+            }
+          ],
+          "weeknightMeals": [
+            "Turkey chili over rice with broccoli",
+            "Chili with a spoon of lime yogurt",
+            "Chili topped with a fried egg"
+          ],
+          "saturdayNight": [
+            "The turkey should already be in the fridge since Friday night. If not, move it tonight and finish thawing it in cold water in the morning.",
+            "Do the fridge check before you shop: it may already cover part of this list."
+          ],
+          "store": "Foodland Kihei",
+          "costcoList": [
+            "Onions (2)",
+            "Bell peppers (2)",
+            "Garlic, if low",
+            "Crushed tomatoes (2 × 28 oz cans)",
+            "Tomato paste (1 small can)",
+            "Beans (3 × 15 oz cans)",
+            "Broccoli (about 3 lb)",
+            "Greek yogurt (2 cups) and 1 lime"
+          ],
+          "notes": [
+            "Uses up the last frozen protein: the 3.25 lb of ground turkey.",
+            "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
+            "After this week the freezer holds no planned protein, so Week 11 needs a protein buy. That is likely a Costco trip."
           ]
         }
       ]
-    },
-    {
-      "month": 3,
-      "theme": "Sauces and knife speed",
-      "status": "outline",
-      "goals": ["Five sauces by heart", "Dice an onion in under a minute"],
-      "candidateDishes": ["Chimichurri", "Tzatziki", "Peanut sauce", "Salsa verde", "Pan gravy"]
     },
     {
       "month": 4,
