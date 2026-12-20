@@ -936,12 +936,45 @@
             "Moved from Week 7, when the pork stayed in the freezer.",
             "Cooking from frozen is safe; it just takes about 50% longer. Go by the thermometer: 145°F in the thickest part.",
             "Portion 6 meals for the fridge (Mon–Wed) and 8 for the freezer (Thu–Sun).",
-            "Still in the freezer after this week: two packs of chicken thighs and two packs of breasts (Week 9, Dec 27), and 3.25 lb of ground turkey (Week 10, Jan 3)."
+            "Still in the freezer after this week: two packs of chicken thighs and two packs of breasts (Week 9, Dec 27), and 3.25 lb of ground turkey (Week 10, Jan 3).",
+            "Christmas Day (Friday): a one-off French roast chicken dinner, separate from the pork meals. See Midweek: Friday for the recipe and shopping list."
           ],
           "saturdayNight": [
             "Move both pork loin halves from the freezer to the fridge tonight. They will not fully thaw by morning, so finish them in cold water or roast from frozen.",
             "Do the fridge check before you shop: it may already cover part of this list."
-          ]
+          ],
+          "midweek": {
+            "day": "Friday",
+            "title": "Christmas dinner: poulet rôti",
+            "task": "Whole roast chicken with a white wine and butter pan sauce, potatoes roasted under the bird, haricots verts with shallots, baguette, green salad with Dijon vinaigrette, a cheese course, and the pots de crème made yesterday. Start about 2 hours before you want to eat.",
+            "buyFresh": "Shop Wednesday, Dec 23; the full list is under ingredients. Get the baguette Thursday or Friday morning.",
+            "ingredients": [
+              "Chicken: 1 whole chicken (4–5 lb), 1 tbsp kosher salt, 3 tbsp soft unsalted butter, 1 lemon, a few sprigs fresh thyme",
+              "Potatoes: 2 lb Yukon Gold potatoes, halved (quartered if large), 1 tbsp olive oil, 1 tsp kosher salt",
+              "Pan sauce: 1/2 cup dry white wine, 1/2 cup chicken stock, 2 tbsp cold unsalted butter",
+              "Haricots verts: 1 lb thin green beans, trimmed; 1 shallot, minced; 2 tbsp butter; salt",
+              "Salad: 1 head butter lettuce or a bag of mixed greens; vinaigrette of 1 tbsp Dijon mustard, 1 tbsp red wine vinegar, 3 tbsp olive oil, a pinch of salt, half a minced shallot",
+              "Cheese course: brie or camembert, Comté (Gruyère if Foodland has no Comté), and a soft goat cheese",
+              "Baguette (1)",
+              "Pots de crème (4 ramekins): 1 1/4 cups heavy cream, 1/2 cup whole milk, 4 oz bittersweet chocolate, 4 egg yolks, 3 tbsp sugar, 1/2 tsp vanilla, a pinch of salt",
+              "Optional apéritif: crème de cassis and sparkling wine for kir royal, radishes with butter and flaky salt, olives"
+            ],
+            "steps": [
+              "Thursday (Christmas Eve), dry-brine: pat the chicken dry, salt it all over and inside with the 1 tbsp kosher salt, and leave it uncovered on a plate or rack in the fridge overnight. Dry skin roasts crisp.",
+              "Thursday, pots de crème: heat the oven to 325°F. Heat the cream and milk until steaming, pour over the chopped chocolate and stir smooth. Whisk the yolks, sugar and salt, then slowly whisk in the chocolate mixture and the vanilla. Strain into 4 ramekins, set them in a baking dish, and pour hot water halfway up their sides. Bake 30–40 minutes, until the edges are set and the centers still jiggle. Cool, then chill at least 4 hours, ideally overnight.",
+              "Thursday, vinaigrette: whisk the Dijon, vinegar, shallot and salt, then the oil. Keep it in a jar in the fridge.",
+              "Friday, 2 hours before dinner: take the chicken out of the fridge. Heat the oven to 425°F. Take the cheeses out to come to room temperature.",
+              "Toss the potatoes with the oil and salt and spread them in a roasting pan or large cast-iron skillet.",
+              "Rub the chicken with the soft butter, put the halved lemon and thyme inside, tie the legs if you like, and set it breast up on top of the potatoes.",
+              "Roast 60–80 minutes, until the thickest part of the thigh reads 175°F and the breast 160–165°F. If the skin browns too fast, lay foil loosely over the breast.",
+              "Move the chicken to a board and rest it 15 minutes. If the potatoes are not browned, put them back in the oven at 450°F while it rests.",
+              "Pan sauce: lift out the potatoes, spoon off most of the fat, and set the pan over medium heat. Add the wine and scrape up the browned bits; reduce by half. Add the stock and reduce by half again. Off the heat, swirl in the cold butter and season with salt.",
+              "Haricots verts: boil in well-salted water 3–4 minutes, drain. Cook the shallot in the butter over medium 2 minutes, add the beans, toss and salt.",
+              "Dress the salad right before serving. Carve the chicken and serve with the sauce, potatoes, beans and warm baguette.",
+              "After the main course: the salad, then the cheese, then the pots de crème.",
+              "Leftover chicken keeps 3–4 days in the fridge; use it in the weekend meals."
+            ]
+          }
         }
       ]
     },
@@ -1278,5 +1311,21 @@
         "task": "Fridge clear-out: toss anything old, wipe the shelves, then do the fridge check."
       }
     ]
-  }
+  },
+  "extras": [
+    {
+      "id": "christmas-2026-shop",
+      "date": "2026-12-23",
+      "lines": [
+        "Christmas shop today (Foodland): whole chicken 4–5 lb, Yukon Gold potatoes 2 lb, thin green beans 1 lb, 2 shallots, lemon, fresh thyme, unsalted butter, dry white wine, chicken stock, salad greens, Dijon, heavy cream, whole milk, bittersweet chocolate 4 oz, 3 cheeses (brie or camembert, Comté or Gruyère, goat), sugar and vanilla if out. Optional: cassis, sparkling wine, radishes, olives."
+      ]
+    },
+    {
+      "id": "christmas-2026-prep",
+      "date": "2026-12-24",
+      "lines": [
+        "Christmas Eve prep (about 45 min): dry-brine the chicken uncovered in the fridge, bake the pots de crème and chill them overnight, and whisk the vinaigrette. Get the baguette. Steps: cooking plan site, Week 8, Midweek: Friday."
+      ]
+    }
+  ]
 }
